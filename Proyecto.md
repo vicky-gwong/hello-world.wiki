@@ -2,13 +2,12 @@
 
 Descripción de Clases
 
-1. Clase Main
+** 1. Clase Main **
 Es la clase controladora y el punto de entrada de la aplicación. Gestiona el flujo principal, el menú interactivo y la persistencia de datos en archivos de texto.
 * Propósito: Orquestar la interacción entre el usuario y los modelos de datos, asegurando que la información se cargue al inicio y se guarde al finalizar.
 
-Variables: listaDoctores, listaPacientes, listaCitas.
-
-FORMATO: Constante que define el patrón de fecha y hora (dd/MM/yyyy HH:mm).
+* Variables: listaDoctores, listaPacientes, listaCitas.
+  FORMATO: Constante que define el patrón de fecha y hora (dd/MM/yyyy HH:mm).
 
 * Métodos:
 
