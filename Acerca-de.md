@@ -1,0 +1,1 @@
+Este sistema de citas facilita la creación y registro de información sobre doctores, pacientes y citas. 
